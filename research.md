@@ -40,7 +40,7 @@ redirect_from:
 <div class="card">
   <h3>Cascading Failures in Multiplex Flow Networks</h3>
   <p class="meta">PhD Research · 2024–2026 · Advisor: Prof. Osman Yağan</p>
-  <p>Mathematical and simulation models for overload-based cascades in multiplex networks with joint and partial functionality. We analyze robustness, optimal capacity allocation, and transition behavior. Published in IEEE TNSE, with follow-up work in the final editorial phase at Physical Review E.</p>
+  <p>Mathematical and simulation models for overload-based cascades in multiplex networks with joint and partial functionality. We analyze robustness, optimal capacity allocation, and transition behavior. Published in IEEE TNSE, with follow-up work accepted at Physical Review E.</p>
   <div class="tags"><span>Cascading failures</span><span>Network science</span><span>Optimization</span><span>Simulation</span></div>
 </div>
 

@@ -16,7 +16,7 @@ papers:
     year: 2026
     title: Overload-Based Cascades in Multiplex Flow Networks with Partial Functionality
     venue: Physical Review E
-    details: under review (final editorial phase)
+    details: accepted
     selected: true
     links:
       arXiv: https://arxiv.org/abs/2607.02844
@@ -53,6 +53,12 @@ papers:
       Paper: https://onlinelibrary.wiley.com/doi/abs/10.1002/sdr.1671
 
 conferences:
+  - authors: İrsoy, O., & Yağan, O.
+    year: 2027
+    title: "Overload-Based Cascading Failures in Multiplex Flow Networks: Dynamics and Robustness Optimization"
+    venue: NetSci 2027
+    details: abstract submitted
+
   - authors: İrsoy, O., & Yağan, O.
     year: 2025
     title: Analysis and Optimization of Robustness in Multiplex Flow Networks Against Cascading Failures

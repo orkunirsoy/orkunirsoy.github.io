@@ -12,7 +12,7 @@ subtitle: Teaching and mentoring at Carnegie Mellon and Boğaziçi University.
 
 <div class="card">
   <h3>Networks in the Real World (18-755)</h3>
-  <p class="meta">Teaching Assistant · Electrical and Computer Engineering, Carnegie Mellon University · Fall 2024</p>
+  <p class="meta">Teaching Assistant · Electrical and Computer Engineering, Carnegie Mellon University · Fall 2024, Fall 2025</p>
   <p>Assisted with a course on the application of network science to various real-world systems.</p>
 </div>
 
